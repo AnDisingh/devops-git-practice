@@ -371,3 +371,150 @@ This document will help me remember important Git commands,
 understand their purpose, and use them during real-world
 DevOps projects.
 
+
+---
+
+## 6. Additional Git Commands
+
+These commands help manage files, branches, and remote repositories.
+
+### 1. Show Remote Repository
+
+**Command:**
+```bash
+git remote -v
+```
+
+**Explanation:** Displays the remote repository names and their URLs. It helps verify the connection between the local repository and GitHub.
+
+**Example:**
+```bash
+git remote -v
+```
+
+### 2. Download Latest Changes
+
+**Command:**
+```bash
+git pull
+```
+
+**Explanation:** Fetches the latest changes from the remote repository and integrates them into the current local branch.
+
+**Example:**
+```bash
+git pull origin main
+```
+
+### 3. Upload Local Commits
+
+**Command:**
+```bash
+git push
+```
+
+**Explanation:** Uploads local commits to the connected remote repository.
+
+**Example:**
+```bash
+git push origin main
+```
+
+### 4. Create a New Branch
+
+**Command:**
+```bash
+git branch branch-name
+```
+
+**Explanation:** Creates a new branch without switching to it.
+
+**Example:**
+```bash
+git branch feature-branch
+```
+
+### 5. Switch Branch
+
+**Command:**
+```bash
+git switch branch-name
+```
+
+**Explanation:** Switches from the current branch to another existing branch.
+
+**Example:**
+```bash
+git switch feature-branch
+```
+
+### 6. Create and Switch Branch
+
+**Command:**
+```bash
+git switch -c branch-name
+```
+
+**Explanation:** Creates a new branch and switches to it immediately.
+
+**Example:**
+```bash
+git switch -c testing-branch
+```
+
+### 7. Remove a Branch
+
+**Command:**
+```bash
+git branch -d branch-name
+```
+
+**Explanation:** Deletes a local branch that has already been merged.
+
+**Example:**
+```bash
+git branch -d feature-branch
+```
+
+### 8. Show Remote and Local Branches
+
+**Command:**
+```bash
+git branch -a
+```
+
+**Explanation:** Displays all local and remote-tracking branches.
+
+**Example:**
+```bash
+git branch -a
+```
+
+### 9. Restore an Unstaged File
+
+**Command:**
+```bash
+git restore filename
+```
+
+**Explanation:** Discards unstaged changes in a file and restores it to the latest committed version. Use carefully because discarded changes cannot easily be recovered.
+
+**Example:**
+```bash
+git restore git-commands.md
+```
+
+### 10. Unstage a File
+
+**Command:**
+```bash
+git restore --staged filename
+```
+
+**Explanation:** Removes a file from the staging area without deleting its changes from the working directory.
+
+**Example:**
+```bash
+git restore --staged git-commands.md
+```
+
