@@ -517,4 +517,63 @@ git restore --staged filename
 ```bash
 git restore --staged git-commands.md
 ```
+---
+
+## 7. More Useful Git Commands
+
+### 1. Show a Specific Commit
+
+**Command:**
+```bash
+git show HEAD
+```
+
+**Explanation:** Displays detailed information about the latest commit, including the changes introduced.
+
+**Example:**
+```bash
+git show HEAD
+```
+
+### 2. View Recent Commits
+
+**Command:**
+```bash
+git log -5 --oneline
+```
+
+**Explanation:** Displays the five most recent commits in a compact format.
+
+**Example:**
+```bash
+git log -5 --oneline
+```
+
+### 3. Compare Two Commits
+
+**Command:**
+```bash
+git diff HEAD~1 HEAD
+```
+
+**Explanation:** Shows the differences between the previous commit and the latest commit.
+
+**Example:**
+```bash
+git diff HEAD~1 HEAD
+```
+
+### 4. View the Current Commit ID
+
+**Command:**
+```bash
+git rev-parse HEAD
+```
+
+**Explanation:** Displays the full commit ID of the current commit.
+
+**Example:**
+```bash
+git rev-parse HEAD
+```
 
