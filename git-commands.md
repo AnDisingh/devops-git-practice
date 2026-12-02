@@ -577,3 +577,40 @@ git rev-parse HEAD
 git rev-parse HEAD
 ```
 
+---
+
+## 8. Git File Management Commands
+
+### 1. Rename a File
+
+**Command:**
+```bash
+git mv old-name new-name
+```
+
+**Explanation:** Renames a tracked file and stages the rename.
+
+### 2. Remove a Tracked File
+
+**Command:**
+```bash
+git rm filename
+```
+
+**Explanation:** Removes a tracked file and stages its deletion.
+
+### 3. Ignore Files
+
+**Command:**
+```bash
+vim .gitignore
+```
+
+**Explanation:** Opens or creates the `.gitignore` file to specify files and folders Git should ignore.
+
+**Example:**
+```text
+*.log
+temp/
+.env
+```
